@@ -3,30 +3,57 @@
 ## 👨‍💻 About Me
 
 🌍 **Location:** Shanghai, China  
-💼 **Role:** Software Engineer  
-🎯 **Goal:** Becoming an Excellent Full-Stack Engineer  
-💝 **Passion:** Open Source Contribution  
+💼 **Role:** Full-Stack Engineer  
+🤖 **Passion:** AI & AI-Powered Application Development  
+🎯 **Goal:** Building Intelligent, High-Performance Full-Stack Systems  
 
-- 🔭 Currently working on full-stack projects
-- 🌱 Learning advanced web and mobile development
-- 👯 Looking to collaborate on open-source projects
-- ⚡ Fun fact: I believe code is poetry in motion!
+- 🔭 Currently working on AI-driven full-stack applications
+- 🌱 Deeply exploring LLM, AI Agents, and AI engineering
+- 👯 Looking to collaborate on AI & open-source projects
+- 💬 Ask me about Python, Go, Vue.js, or anything AI-related
+- ⚡ Fun fact: I believe the best code thinks for itself!
 
 ## 🛠️ Tech Stack
 
+### 🔥 Core Languages
+
 <div align="center">
 
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Gin](https://img.shields.io/badge/-Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
+</div>
+
+### 🤖 AI Agent & Application Development
+
+<div align="center">
+
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![MCP](https://img.shields.io/badge/-MCP-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
+
+</div>
+
+### 🌐 Full-Stack Development
+
+<div align="center">
+
 ![Vue.js](https://img.shields.io/badge/-Vue.js_3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Gin](https://img.shields.io/badge/-Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+</div>
+
+### 🗄️ Infrastructure & Databases
+
+<div align="center">
+
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 </div>
 ---
